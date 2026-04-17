@@ -1,0 +1,23 @@
+{
+  "focus_min": 12.0,
+  "illum_min": 70.0,
+  "illum_max": 220.0,
+  "coverage_min": 20.0,
+  "features": [
+    "focus",
+    "illumination",
+    "coverage"
+  ],
+  "model_acc": 1.0,
+  "model_auc": 1.0,
+  "scaler_mean": [
+    26.218809999999998,
+    139.78466,
+    47.70439666666667
+  ],
+  "scaler_std": [
+    13.980040734939461,
+    49.43985397852357,
+    21.72332109897845
+  ]
+}
